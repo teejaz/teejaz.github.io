@@ -37,7 +37,7 @@ Visit the live portfolio at: [teejaz.github.io](https://teejaz.github.io)
    - Smart parking system (Devpost)
    - Java personal blog platform
    - Planetary system simulation
-   - Solar system to-do app
+   - AI Goal Visualizer (solar system task prioritization, live at goals.teejaz.com)
    - AI-assisted journal
    - Jarvis Edge AI assistant
    - OpenCV image processing
