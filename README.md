@@ -41,6 +41,7 @@ Visit the live portfolio at: [teejaz.github.io](https://teejaz.github.io)
    - AI-assisted journal
    - Jarvis Edge AI assistant
    - OpenCV image processing
+   - AI Goal Visualizer (solar system task prioritization)
 3. **3D Projects**: Gallery of 3D artwork and simulations
 4. **Links**: Additional resources and connections
 
