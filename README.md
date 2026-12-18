@@ -34,10 +34,13 @@ Visit the live portfolio at: [teejaz.github.io](https://teejaz.github.io)
 
 1. **Home**: Introduction with social links and personal photos
 2. **Projects**: Showcase of development projects including:
-   - AI/TensorFlow image painting
-   - Smart parking system
-   - Java blog platform
+   - Smart parking system (Devpost)
+   - Java personal blog platform
    - Planetary system simulation
+   - Solar system to-do app
+   - AI-assisted journal
+   - Jarvis Edge AI assistant
+   - OpenCV image processing
 3. **3D Projects**: Gallery of 3D artwork and simulations
 4. **Links**: Additional resources and connections
 
